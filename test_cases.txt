@@ -1,0 +1,45 @@
+Org.structure data transfer (Departments, Positions etc.)
+Employee data transfer via SF Hire and Termination scenarios
+LTA Global
+STA Global
+Intercompany transfer
+OM data transfer: Org.units and Positions (IT1000 & IT1001)
+PA data transfer: IT0000, IT0001, IT0002, IT0006, IT0007, IT0008, IT2001, IT2002)
+Execution of HRMS program ZHOBP_GLOBAL_PAYROLL 
+to extract PA data from HRMS and to generate file
+ESS Time Reporting
+ESS Team Calendar
+MSS Line Manager Time Approval
+ESS Project Manager Time Approval
+FSO Time Reporting
+FSO Team Calendar
+FSO Time Sheet Status
+ESS Time Accounts
+ESS Time Statement
+access to user guides via SAP EP ESS/MSS
+PA IT0007
+OM IT0315
+Timesheet data transfer into HRMS IT2001 & IT2002
+Cost Center master data transfer into HRMS
+API Integration scenerio for Actionable Approval Teams
+Access to HRMS via Fire Fighter IDs in GRC
+OM data transfer: Org.units and Positions (IT1000 & IT1001)
+PA data transfer: IT0000, IT0001, IT0007, IT2006
+Retrieve approval limit information from HRMS IT1222 via Ericsson Buyer
+HRMS Transport management via SolMan
+Extraction of HRMS reports into MS Excel
+Data transfer to SAP HANA Database for Analytics
+HRMS data extraxtion according to data archiving scope
+Archive write
+Archive read
+Retrieval from SAP transactions
+ILM retention
+Performance & timeout behavior
+RMED(Spain) Global Payroll Interface to ADP
+RMED(Spain) Cost Center Interface to ADP
+TS transfer for Monthly scenarios having X42 and X31 profiles
+TS transfer for weekly scenarios having  X*31 profiles
+Infotype 0002 and 0009 create/update for an emplyoee from PA30 and save the data in system
+Create a new position and org unit + relationship between them from PP01 t-code
+Update the position, Update the Org unit, and the relationship date
+Delimit position
